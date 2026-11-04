@@ -1,0 +1,897 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    overflow-x: hidden;
+}
+
+body.no-scroll {
+    overflow: hidden;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* ШАПКА */
+.header {
+    width: 100%;
+    height: 80px;
+    background-color: #ffffff;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 9999;
+}
+
+.inner_header {
+    max-width: 1200px;
+    height: 100%;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-img {
+    height: 58px;
+    width: auto;
+    display: block;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+
+.navigation {
+    display: flex;
+    list-style: none;
+    gap: 35px;
+}
+
+.navigation a {
+    color: #000;
+    font-size: 18px;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #ef6f6c;
+}
+
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.burger-menu span {
+    width: 100%;
+    height: 3px;
+    background-color: #000;
+    border-radius: 2px;
+}
+
+/* HERO */
+.video-hero {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    min-height: 500px;
+    overflow: hidden;
+    background-color: #000;
+}
+
+.video-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    z-index: 1;
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    padding: 0 20px 80px;
+    z-index: 2;
+    text-align: center;
+}
+
+.hero-text-container {
+    width: 100%;
+    max-width: 1200px;
+    color: #ffffff;
+}
+
+.hero-title {
+    font-size: 40px;
+    font-weight: 700;
+    margin-bottom: 300px;
+    text-transform: uppercase;
+}
+
+.hero-subtitle {
+    font-size: 40px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #e0e0e0;
+}
+
+.hero-btn {
+    display: inline-block;
+    background-color: #ef6f6c;
+    color: #ffffff;
+    padding: 14px 35px;
+    font-size: 26px;
+    font-weight: 600;
+    text-transform: uppercase;
+    border-radius: 30px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.hero-btn:hover {
+    background-color: #d65c59;
+    transform: translateY(-3px);
+}
+
+/* ІНТЕРАКТИВНА СЕКЦІЯ ТУРІВ З ЗНАКОМ */
+.site-section {
+    padding: 80px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 50px;
+    position: relative;
+    color: #2c3e50;
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: #ef6f6c;
+    margin: 10px auto 0;
+}
+
+.interactive-sign-section {
+    background-color: #ffffff;
+    padding: 60px 0;
+}
+
+.sign-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 70px;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.cards-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+/* КВАДРАТНА КАРТКА-ФОТО */
+.photo-tour-card {
+    position: relative;
+    width: 260px;
+    height: 260px;
+    border-radius: 20px;
+    overflow: hidden;
+    cursor: pointer;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-tour-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.22);
+}
+
+.card-bg-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.photo-tour-card:hover .card-bg-img {
+    transform: scale(1.08);
+}
+
+.card-photo-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 50%, transparent 100%);
+    padding: 20px 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    box-sizing: border-box;
+}
+
+.card-photo-overlay .card-badge {
+    background-color: #ef6f6c;
+    color: #ffffff;
+    font-size: 10px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.card-photo-overlay h4 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ffffff;
+    margin: 0;
+    line-height: 1.35;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.6);
+}
+
+/* ЦЕНТРАЛЬНИЙ ЗНАК */
+.center-wooden-sign {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 180px;
+}
+
+.sign-post {
+    position: relative;
+    width: 16px;
+    height: 360px;
+    background-color: #2c3e50;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 60px;
+    gap: 35px;
+}
+
+.arrow-sign {
+    background: #ffffff;
+    border: 4px solid #2c3e50;
+    padding: 10px 18px;
+    font-weight: 800;
+    font-size: 20px;
+    color: #2c3e50;
+    position: relative;
+    width: 110px;
+    text-align: center;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.left-arrow {
+    margin-right: 60px;
+    border-radius: 8px 0 0 8px;
+}
+
+.left-arrow::before {
+    content: '';
+    position: absolute;
+    left: -18px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-top: 16px solid transparent;
+    border-bottom: 16px solid transparent;
+    border-right: 18px solid #2c3e50;
+}
+
+.right-arrow {
+    margin-left: 60px;
+    border-radius: 0 8px 8px 0;
+}
+
+.right-arrow::after {
+    content: '';
+    position: absolute;
+    right: -18px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-top: 16px solid transparent;
+    border-bottom: 16px solid transparent;
+    border-left: 18px solid #2c3e50;
+}
+
+.sign-caption {
+    margin-top: 25px;
+    font-weight: 800;
+    font-size: 15px;
+    color: #2c3e50;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    text-align: center;
+}
+
+/* СЕКЦІЯ ВІДГУКІВ */
+.reviews-section {
+    background-color: #f0f4f8;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.review-card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.review-img-wrapper {
+    width: 100%;
+    height: 300px;
+}
+
+.review-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.review-content {
+    padding: 20px;
+}
+
+.review-author {
+    font-size: 17px;
+    font-weight: 700;
+    color: #2c3e50;
+    margin-bottom: 6px;
+}
+
+.review-text {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #4a5568;
+    font-style: italic;
+}
+
+/* FAQ */
+.faq-section {
+    background-color: #ffffff;
+}
+
+.faq-container {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.faq-item {
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background-color: #f8fafc;
+}
+
+.faq-item.active {
+    border-color: #ef6f6c;
+    background-color: #ffffff;
+}
+
+.faq-question {
+    width: 100%;
+    padding: 16px 20px;
+    background: none;
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 17px;
+    font-weight: 700;
+    color: #2c3e50;
+    cursor: pointer;
+}
+
+.faq-answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 20px;
+    transition: max-height 0.3s ease, padding 0.3s ease;
+}
+
+.faq-item.active .faq-answer {
+    max-height: 300px;
+    padding: 0 20px 16px 20px;
+}
+
+/* ПРО НАС */
+.about-section {
+    background-color: #f0f4f8;
+}
+
+.about-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.footer {
+    background-color: #101010;
+    color: #666;
+    text-align: center;
+    padding: 25px 0;
+    font-size: 14px;
+}
+
+/* ПОВНОЕКРАННА СТОРІНКА ТУРУ */
+.full-page-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: #ffffff;
+    z-index: 999999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+    overflow-y: auto;
+}
+
+.full-page-modal.open {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.full-page-content {
+    background-color: #ffffff;
+    width: 100%;
+    min-height: 100vh;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    box-shadow: none;
+    position: relative;
+}
+
+.full-page-modal .modal-close {
+    position: fixed;
+    top: 25px;
+    right: 35px;
+    font-size: 40px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #ffffff;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 1000000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background 0.3s ease;
+}
+
+.full-page-modal .modal-close:hover {
+    background: #ef6f6c;
+}
+
+.tour-hero-header {
+    width: 100%;
+    height: 55vh;
+    min-height: 380px;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+}
+
+.tour-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.3) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 50px 20px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.tour-hero-overlay h1 {
+    font-size: 42px;
+    font-weight: 800;
+    margin: 12px 0 8px;
+    text-transform: uppercase;
+}
+
+.tour-subtitle-text {
+    font-size: 18px;
+    color: #e0e0e0;
+}
+
+.modal-day {
+    display: inline-block;
+    background-color: #ef6f6c;
+    color: white;
+    padding: 6px 16px;
+    border-radius: 16px;
+    font-size: 14px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.tour-full-body {
+    max-width: 850px;
+    margin: 50px auto;
+    padding: 0 20px;
+}
+
+.program-heading {
+    font-size: 26px;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.day-card-item {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 30px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.day-card-img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+
+.day-card-content {
+    padding: 22px 25px;
+}
+
+.day-badge-number {
+    display: inline-block;
+    background: #ef6f6c;
+    color: #fff;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.day-card-content h4 {
+    font-size: 20px;
+    color: #2c3e50;
+    margin-bottom: 12px;
+}
+
+.day-card-content p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+.modal-booking-box {
+    background: #f8fafc;
+    border: 2px dashed #ef6f6c;
+    border-radius: 18px;
+    padding: 35px;
+    text-align: center;
+    margin-top: 45px;
+}
+
+.modal-booking-box h3 {
+    font-size: 24px;
+    color: #2c3e50;
+    margin-bottom: 8px;
+}
+
+.modal-booking-box p {
+    font-size: 15px;
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 850px) {
+    .sign-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .center-wooden-sign {
+        order: -1;
+    }
+
+    .cards-column {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .photo-tour-card {
+        width: 100%;
+        max-width: 320px;
+        height: 320px;
+    }
+}
+
+@media (max-width: 768px) {
+    .tour-hero-overlay h1 {
+        font-size: 28px;
+    }
+
+    .day-card-img {
+        height: 200px;
+    }
+}
+
+/* ==========================================
+/* ==========================================
+   СЕКЦІЯ ХТО МИ?
+   ========================================== */
+.about-section {
+    background-color: #ffffff;
+    padding: 70px 0;
+}
+
+.about-hero-block {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1050px;
+    margin: 0 auto;
+    background: #f8fafc;
+    padding: 40px;
+    border-radius: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.about-main-img-box {
+    flex: 1;
+    max-width: 420px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.about-main-img {
+    width: 100%;
+    height: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    display: block;
+}
+
+.about-text-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.about-text-content p {
+    font-size: 17px;
+    line-height: 1.65;
+    color: #4a5568;
+    margin: 0;
+}
+
+.about-lead {
+    font-size: 18px !important;
+    color: #2c3e50 !important;
+}
+
+.about-slogan {
+    font-size: 22px !important;
+    font-weight: 800;
+    color: #ef6f6c !important;
+    margin-top: 10px !important;
+}
+
+/* Адаптивність для мобільних пристроїв */
+@media (max-width: 992px) {
+    .about-hero-block {
+        flex-direction: column;
+        padding: 25px;
+        gap: 30px;
+    }
+
+    .about-main-img-box {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   СЕКЦІЯ КОНТАКТІВ (ТЕМНИЙ СТИЛЬ)
+   ========================================== */
+.contacts-section {
+    background-color: #101010;
+    padding: 70px 0 90px;
+}
+
+.contacts-section .section-title {
+    color: #ffffff;
+}
+
+.contacts-subtitle {
+    text-align: center;
+    font-size: 17px;
+    color: #a0aec0;
+    margin-top: -30px;
+    margin-bottom: 40px;
+}
+
+.contacts-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* Картка контакту */
+.contact-card {
+    background: #1a1a1a;
+    border: 2px solid #2d3748;
+    border-radius: 16px;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    min-width: 260px;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.contact-card:hover {
+    transform: translateY(-4px);
+    border-color: #ef6f6c;
+    box-shadow: 0 10px 25px rgba(239, 111, 108, 0.25);
+    background: #222222;
+}
+
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    background: #2d3748;
+    border-radius: 12px;
+    color: #ffffff;
+    transition: color 0.3s ease, background 0.3s ease;
+}
+
+.contact-card:hover .contact-icon {
+    background: #ef6f6c;
+    color: #ffffff;
+}
+
+.contact-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-label {
+    font-size: 12px;
+    font-weight: 700;
+    color: #718096;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.contact-value {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+    margin-top: 2px;
+}
+
+@media (max-width: 768px) {
+    .contact-card {
+        width: 100%;
+    }
+}
+
+/* ==========================================
+   ЦЕНТРУВАННЯ ТЕКСТУ ОПИСУ ТУРУ У МОДАЛЬНОМУ ВІКНІ
+   ========================================== */
+.tour-header-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* Центрує кнопкоподібний бейдж VIP CAMPING */
+    text-align: center;
+    /* Центрує весь текст усередині */
+    margin: 30px auto 40px;
+    /* Додає гарні відступи зверху та знизу */
+    max-width: 800px;
+    /* Обмежує ширину для комфортного читання */
+    padding: 0 15px;
+}
+
+.tour-main-title {
+    font-size: 30px;
+    font-weight: 800;
+    color: #2c3e50;
+    margin-bottom: 12px;
+    text-align: center;
+}
+
+.tour-vip-badge {
+    display: inline-block;
+    background-color: #ef6f6c;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 800;
+    padding: 6px 18px;
+    border-radius: 20px;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+}
+
+.tour-top-subtitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ef6f6c;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.tour-description {
+    font-size: 16px;
+    line-height: 1.65;
+    color: #4a5568;
+    margin: 0 auto;
+    text-align: center;
+}
