@@ -5,7 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="css/style.css">
-    <title>Магічні Доломіти — Авторські Тури</title>
+    <title>Туди-Сюди — Авторські Тури</title>
 </head>
 
 <body>
@@ -14,19 +14,19 @@
         <div class="inner_header">
             <div class="logo_container">
                 <a href="#">
-                    <img src="video/Logo.webp" alt="Магічні Доломіти" class="logo-img">
+                    <img src="img/Logo.webp" alt="Туди-Сюди" class="logo-img">
                 </a>
             </div>
 
-            <div class="burger-menu" id="burgerToggle">
+            <button class="burger-menu" id="burgerToggle" aria-label="Відкрити меню">
                 <span></span>
                 <span></span>
                 <span></span>
-            </div>
+            </button>
 
             <ul class="navigation" id="navMenu">
                 <li><a href="#">Головна</a></li>
-                <li><a href="#tours">Календар подорожів</a></li>
+                <li><a href="#tours">Календар подорожей</a></li>
                 <li><a href="#about">Хто ми</a></li>
                 <li><a href="#contacts">Контакти</a></li>
             </ul>
@@ -41,22 +41,21 @@
 
         <div class="video-overlay">
             <div class="hero-text-container">
-                <h1 class="hero-title">Пригода, яка змінить ваше життя</h1>
+                <h1 class="hero-title">Пригода, яка змінить життя</h1>
                 <p class="hero-subtitle">Твоя подорож починається тут</p>
                 <a href="#tours" class="hero-btn">Забронювати</a>
             </div>
         </div>
     </section>
 
-    <div class="container">
-        <main class="main-content">
+    <main class="main-content">
 
-            <!-- ІНТЕРАКТИВНА СЕКЦІЯ ТУРІВ З ЗНАКОМ -->
-            <section id="tours" class="site-section interactive-sign-section">
+        <!-- СЕКЦІЯ ТУРІВ З ЗНАКОМ -->
+        <section id="tours" class="site-section interactive-sign-section">
+            <div class="container">
                 <h2 class="section-title">Обери свій напрямок</h2>
 
                 <div class="sign-container">
-
                     <!-- ЛІВА КОЛОНКА -->
                     <div class="cards-column left-column">
                         <article class="photo-tour-card" data-tour-id="dolomites">
@@ -71,7 +70,7 @@
                             <img src="img/IMG_5345.JPG" alt="Мадейра" class="card-bg-img">
                             <div class="card-photo-overlay">
                                 <span class="card-badge">АВТОРСЬКИЙ ТУР</span>
-                                <h4>Мадейра на 360 градусів</h4>
+                                <h4>Мадейра на 360°</h4>
                             </div>
                         </article>
                     </div>
@@ -79,12 +78,8 @@
                     <!-- ЦЕНТРАЛЬНИЙ ЗНАК -->
                     <div class="center-wooden-sign">
                         <div class="sign-post">
-                            <div class="arrow-sign left-arrow">
-                                <span>ТУДИ</span>
-                            </div>
-                            <div class="arrow-sign right-arrow">
-                                <span>СЮДИ</span>
-                            </div>
+                            <div class="arrow-sign left-arrow"><span>ТУДИ</span></div>
+                            <div class="arrow-sign right-arrow"><span>СЮДИ</span></div>
                         </div>
                         <p class="sign-caption">РАЗОМ НА КРАЙ СВІТУ</p>
                     </div>
@@ -107,145 +102,131 @@
                             </div>
                         </article>
                     </div>
-
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- СЕКЦІЯ ВІДГУКІВ -->
-            <section id="reviews" class="site-section reviews-section">
-                <h2 class="section-title">Відгуки наших мандрівників</h2>
+        <!-- СЕКЦІЯ ВІДГУКІВ -->
+        <section id="reviews" class="site-section reviews-section">
+            <div class="container">
+                <h2 class="section-title">Відгуки мандрівників</h2>
 
                 <div class="reviews-grid">
                     <article class="review-card">
                         <div class="review-img-wrapper">
-                            <img src="img/Reviews/Mary.PNG" alt="Відгук mary.lvk" class="review-img"
+                            <img src="img/marylvk.PNG" alt="Відгук mary.lvk" class="review-img"
                                 onerror="this.onerror=null; this.src='Reviews/IMG_7467.jpg';">
                         </div>
                         <div class="review-content">
                             <h3 class="review-author">mary.lvk</h3>
-                            <p class="review-text">«Найкраща пригода нашого життя! поки що.. 🏔 Якщо ви також хочете,
-                                вам сюди @tydu_sydu.team»</p>
+                            <p class="review-text">«Найкраща пригода нашого життя! Поки що... 🏔 Хочете так само — вам
+                                до @tydu_sydu.team»</p>
                         </div>
                     </article>
 
                     <article class="review-card">
                         <div class="review-img-wrapper">
-                            <img src="img/Reviews/IMG_7468.PNG" alt="Відгук natali_makarenko__" class="review-img"
+                            <img src="img/Natali.PNG" alt="Відгук natali_makarenko__" class="review-img"
                                 onerror="this.onerror=null; this.src='Reviews/IMG_7468.jpg';">
                         </div>
                         <div class="review-content">
                             <h3 class="review-author">natali_makarenko__</h3>
-                            <p class="review-text">«Одна з моїх найкращих подорожей 😍 Дякую нашим неймовірним
-                                організаторам @tydu_sydu.team»</p>
+                            <p class="review-text">«Одна з найкращих подорожей 😍 Дякую неймовірним організаторам
+                                @tydu_sydu.team»</p>
                         </div>
                     </article>
 
                     <article class="review-card">
                         <div class="review-img-wrapper">
-                            <img src="img/Reviews/IMG_7469.PNG" alt="Відгук Марія" class="review-img"
+                            <img src="img/Maria.PNG" alt="Відгук Марія" class="review-img"
                                 onerror="this.onerror=null; this.src='Reviews/IMG_7469.jpg';">
                         </div>
                         <div class="review-content">
                             <h3 class="review-author">Марія</h3>
-                            <p class="review-text">«І ми вам безмежно вдячні за таку можливість 🥹 це були незабутні
-                                враження!»</p>
+                            <p class="review-text">«Безмежно вдячні за таку можливість 🥹 Це були незабутні враження!»
+                            </p>
                         </div>
                     </article>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- СЕКЦІЯ FAQ -->
-            <section id="faq" class="site-section faq-section">
-                <div class="container">
-                    <h2 class="section-title">Часті запитання</h2>
+        <!-- СЕКЦІЯ FAQ -->
+        <section id="faq" class="site-section faq-section">
+            <div class="container">
+                <h2 class="section-title">Часті запитання</h2>
 
-                    <div class="faq-container">
-                        <div class="faq-item">
-                            <button class="faq-question">
-                                <span>1. Що таке авторський тур?</span>
-                                <span class="faq-icon">+</span>
-                            </button>
-                            <div class="faq-answer">
-                                <p>Це подорож, яку ми створили самі — від маршруту до кожної деталі. Це не звичайна
-                                    поїздка великим автобусом і групою людей. Ми подорожуємо невеликою компанією на
-                                    комфортному бусі, багато спілкуємося, знайомимося, сміємося та разом створюємо
-                                    яскраві спогади. 🫶✨</p>
-                            </div>
+                <div class="faq-container">
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>1. Що таке авторський тур?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>Це подорож, яку ми продумуємо самі до дрібниць. Без великих автобусів і натовпів — їздимо
+                                маленькою компанією на комфортному бусі, багато спілкуємось і ловимо справжні емоції.
+                                🫶✨</p>
                         </div>
+                    </div>
 
-                        <div class="faq-item">
-                            <button class="faq-question">
-                                <span>2. Яка кількість людей бере участь у турі?</span>
-                                <span class="faq-icon">+</span>
-                            </button>
-                            <div class="faq-answer">
-                                <p>У групі 6 учасників та 2 організатори. Разом — 8 людей.</p>
-                            </div>
+                    <div class="faq-item">
+                        <button class="faq-question">
+                            <span>2. Скільки людей у групі?</span>
+                            <span class="faq-icon">+</span>
+                        </button>
+                        <div class="faq-answer">
+                            <p>6 учасників та 2 організатори — всього 8 людей.</p>
                         </div>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-            <!-- СЕКЦІЯ ХТО МИ? -->
-            <section id="about" class="site-section about-section">
-                <div class="container">
-                    <h2 class="section-title">Хто ми?</h2>
+        <!-- СЕКЦІЯ ХТО МИ? -->
+        <!-- СЕКЦІЯ ХТО МИ? -->
+        <section id="about" class="site-section about-section">
+            <div class="container">
+                <h2 class="section-title">Хто ми?</h2>
 
-                    <div class="about-hero-block">
-                        <div class="about-main-img-box">
-                            <img src="img/IMG_8116.PNG" alt="Ангеліна та Міша" class="about-main-img"
-                                onerror="this.src='IMG_5513.jpg';">
-                        </div>
+                <div class="about-hero-block">
+                    <div class="about-main-img-box">
+                        <img src="img/IMG_5513.jpg" alt="Ангеліна та Міша" class="about-main-img">
+                    </div>
 
-                        <div class="about-text-content">
-                            <p class="about-lead">
-                                Ми — <strong>Ангеліна та Міша</strong>. Двоє людей, закоханих у подорожі, пригоди та
-                                відкриття нового.
-                            </p>
-                            <p>
-                                Ми створили «Туди-Сюди», щоб ділитися своєю любов’ю до світу, відкривати неймовірні
-                                місця та створювати пригоди, які залишаються в пам’яті на все життя.
-                            </p>
-                            <p>
-                                Для нас подорожі — це набагато більше, ніж просто красиві краєвиди. Це щирі емоції, нові
-                                знайомства, незаплановані моменти, спільні вечори, сміх та відчуття справжньої свободи.
-                            </p>
-                            <p>
-                                Ми хочемо, щоб кожна людина, яка вирушає з нами в дорогу, відчувала себе частиною
-                                великої компанії друзів, а не просто туристом у групі.
-                            </p>
-                            <p>
-                                Ми особисто продумуємо кожну подорож, шукаємо особливі локації та створюємо маршрути, у
-                                яких є місце і для неймовірних відкриттів, і для відпочинку, і для маленьких моментів
-                                щастя.
-                            </p>
-                            <p>
-                                Ми не просто показуємо світ — ми створюємо можливість відчути його по-справжньому.
-                            </p>
-                            <p class="about-slogan">
-                                «Туди-Сюди» — разом на край світу!
-                            </p>
-                        </div>
+                    <div class="about-text-content">
+                        <p class="about-lead">
+                            Ми — <strong>Ангеліна та Міша</strong>, засновники «Туди-Сюди».
+                        </p>
+                        <p>
+                            Для нас подорожі — це більше, ніж просто красиві фото. Це щирі емоції, нові друзі, спільні
+                            вечори й відчуття свободи.
+                        </p>
+                        <p>
+                            Ми особисто створюємо кожен маршрут, шукаємо особливі локації та дбаємо про комфорт — щоб ви
+                            почувалися не туристами, а частиною великої компанії друзів.
+                        </p>
+                        <p class="about-slogan">
+                            «Туди-Сюди» — разом на край світу!
+                        </p>
                     </div>
                 </div>
-            </section>
+            </div>
+        </section>
 
-        </main>
-    </div>
+    </main>
 
-    <!-- ТЕМНИЙ ФУТЕР З КОНТАКТАМИ -->
+    <!-- ФУТЕР З КОНТАКТАМИ -->
     <footer class="footer">
-        <section id="contacts" class="site-section contacts-section">
+        <section id="contacts" class="contacts-section">
             <div class="container">
                 <h2 class="section-title">Зв'язатися з нами</h2>
-                <p class="contacts-subtitle">Забронювати тур або поставити запитання можна у зручному для вас
-                    месенджері:</p>
+                <p class="contacts-subtitle">Бронюйте місце або ставте запитання у зручному месенджері:</p>
 
                 <div class="contacts-links">
                     <a href="https://www.instagram.com/tydu_sydu.team?rpxt=MXQzMHlpd3BwOHdlcA==" target="_blank"
                         class="contact-card instagram">
                         <div class="contact-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
                                 <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
                                 <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -260,7 +241,7 @@
 
                     <a href="https://t.me/tydusydu_team" target="_blank" class="contact-card telegram">
                         <div class="contact-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
                                 <line x1="22" y1="2" x2="11" y2="13"></line>
                                 <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
@@ -274,7 +255,7 @@
 
                     <a href="mailto:tydusydu25@gmail.com" class="contact-card email">
                         <div class="contact-icon">
-                            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
                                 stroke-width="2">
                                 <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z">
                                 </path>
@@ -290,13 +271,13 @@
             </div>
         </section>
 
-        <p class="footer-copy">&copy; 2026 Всі права захищено. Авторські подорожі «Туди-Сюди».</p>
+
     </footer>
 
-    <!-- ПОВНОЕКРАННЕ МОДАЛЬНЕ ВІКНО ТУРУ -->
+    <!-- МОДАЛЬНЕ ВІКНО ТУРУ -->
     <div class="modal-overlay full-page-modal" id="programModal">
         <div class="modal-content full-page-content">
-            <button class="modal-close" id="modalClose">&times;</button>
+            <button class="modal-close" id="modalClose" aria-label="Закрити">&times;</button>
 
             <div class="tour-hero-header" id="modalHeroBg">
                 <div class="tour-hero-overlay">
@@ -307,26 +288,18 @@
             </div>
 
             <div class="tour-full-body container">
-
-                <!-- ВСТУПНИЙ ОПИС ТУРУ -->
                 <div class="tour-header-info">
-                    <h2 class="tour-main-title">ДОЛОМІТИ НА ВСІ 4 СТОРОНИ</h2>
                     <span class="tour-vip-badge">VIP CAMPING ALL INCLUSIVE</span>
-                    <p class="tour-top-subtitle">Тур №1 серед організаторів кемпінг-подорожей!</p>
                     <p class="tour-description">
-                        Цей тур створений для повного перезавантаження серед найкрасивіших гір Європи — щоб бути якомога
-                        ближче до природи, не відмовляючись від комфорту.
+                        Повне перезавантаження серед найкрасивіших гір Європи — максимум природи без відмови від
+                        комфорту.
                     </p>
                 </div>
 
-
-
-                <div class="days-timeline" id="modalDaysContainer">
-                    <!-- Картки днів підставляються з script.js -->
-                </div>
+                <div class="days-timeline" id="modalDaysContainer"></div>
 
                 <div class="modal-booking-box">
-                    <h3>Готові приєднатися до пригоди?</h3>
+                    <h3>Готові до пригоди?</h3>
                     <p>Бронюйте місце в групі через Instagram або Telegram</p>
                     <a href="#contacts" class="hero-btn modal-book-btn" id="modalBookBtn">Забронювати тур</a>
                 </div>
